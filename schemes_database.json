@@ -1,0 +1,259 @@
+{
+  "schemes": [
+    {
+      "scheme_id": "pm_kisan",
+      "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "sector": "agriculture",
+      "target_group": ["farmer"],
+      "eligibility_rules": {
+        "occupation": ["farmer"],
+        "max_land": 2,
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "₹6,000 per year (₹2,000 in 3 installments) as income support",
+      "application_process": "Apply through local agriculture office or online at pmkisan.gov.in",
+      "official_website": "https://pmkisan.gov.in"
+    },
+    {
+      "scheme_id": "soil_health_card",
+      "scheme_name": "Soil Health Card Scheme",
+      "sector": "agriculture",
+      "target_group": ["farmer"],
+      "eligibility_rules": {
+        "occupation": ["farmer"],
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "Free soil testing and personalized fertilizer recommendations",
+      "application_process": "Register at local agricultural department",
+      "official_website": "https://soilhealth.dac.gov.in"
+    },
+    {
+      "scheme_id": "pradhan_mantri_fasal_bima",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana",
+      "sector": "agriculture",
+      "target_group": ["farmer"],
+      "eligibility_rules": {
+        "occupation": ["farmer"],
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "Crop insurance coverage with premium subsidy (up to 50%)",
+      "application_process": "Apply through authorized insurance agents or banks",
+      "official_website": "https://pmfby.gov.in"
+    },
+    {
+      "scheme_id": "bhamashah_card",
+      "scheme_name": "Bhamashah Card Scheme",
+      "sector": "social_welfare",
+      "target_group": ["women", "low_income"],
+      "eligibility_rules": {
+        "gender": ["female"],
+        "annual_income": 500000,
+        "caste": ["any"]
+      },
+      "benefits": "Direct cash transfer to women, health insurance, education support",
+      "application_process": "Apply at Bhamashah enrollment centers",
+      "official_website": "https://bhamashah.rajasthan.gov.in"
+    },
+    {
+      "scheme_id": "sukanya_samriddhi",
+      "scheme_name": "Sukanya Samriddhi Yojana",
+      "sector": "education",
+      "target_group": ["girl_child"],
+      "eligibility_rules": {
+        "gender": ["female"],
+        "age_range": [0, 10],
+        "caste": ["any"]
+      },
+      "benefits": "High-interest savings account (7.6% p.a.) for girl child education and marriage",
+      "application_process": "Open account at post office or authorized banks",
+      "official_website": "https://www.indiapost.gov.in"
+    },
+    {
+      "scheme_id": "beti_bachao_beti_padhao",
+      "scheme_name": "Beti Bachao Beti Padhao",
+      "sector": "education",
+      "target_group": ["girl_child", "women"],
+      "eligibility_rules": {
+        "gender": ["female"],
+        "caste": ["any"]
+      },
+      "benefits": "Educational support, awareness programs, and incentives for girl child education",
+      "application_process": "Apply through school or local administration",
+      "official_website": "https://wcd.nic.in"
+    },
+    {
+      "scheme_id": "national_scholarship",
+      "scheme_name": "National Scholarship Scheme",
+      "sector": "education",
+      "target_group": ["student"],
+      "eligibility_rules": {
+        "occupation": ["student"],
+        "education_level": ["10th", "12th", "graduate"],
+        "annual_income": 450000,
+        "caste": ["sc", "st", "obc"]
+      },
+      "benefits": "₹500-₹10,000 per month based on category and merit",
+      "application_process": "Apply online at scholarships.gov.in",
+      "official_website": "https://scholarships.gov.in"
+    },
+    {
+      "scheme_id": "post_matric_scholarship",
+      "scheme_name": "Post-Matric Scholarship for SC/ST Students",
+      "sector": "education",
+      "target_group": ["student"],
+      "eligibility_rules": {
+        "occupation": ["student"],
+        "education_level": ["12th", "graduate"],
+        "caste": ["sc", "st"]
+      },
+      "benefits": "Tuition fees, maintenance allowance, and book allowance",
+      "application_process": "Apply through educational institution",
+      "official_website": "https://scholarships.gov.in"
+    },
+    {
+      "scheme_id": "ujjwala_scheme",
+      "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+      "sector": "social_welfare",
+      "target_group": ["low_income", "women"],
+      "eligibility_rules": {
+        "annual_income": 500000,
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "Free LPG connection and first refill for below poverty line families",
+      "application_process": "Apply at nearest LPG distributor",
+      "official_website": "https://pmuy.gov.in"
+    },
+    {
+      "scheme_id": "ayushman_bharat",
+      "scheme_name": "Ayushman Bharat - PMJAY",
+      "sector": "health",
+      "target_group": ["low_income"],
+      "eligibility_rules": {
+        "annual_income": 500000,
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "₹5 lakh health insurance coverage per family per year",
+      "application_process": "Register through PMJAY portal or empaneled hospitals",
+      "official_website": "https://pmjay.gov.in"
+    },
+    {
+      "scheme_id": "jan_dhan_yojana",
+      "scheme_name": "Pradhan Mantri Jan Dhan Yojana",
+      "sector": "financial_inclusion",
+      "target_group": ["low_income", "unbanked"],
+      "eligibility_rules": {
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "Free bank account, ₹1 lakh accidental insurance, ₹30,000 life insurance",
+      "application_process": "Open account at any bank branch",
+      "official_website": "https://pmjdy.gov.in"
+    },
+    {
+      "scheme_id": "mudra_loan",
+      "scheme_name": "Pradhan Mantri MUDRA Yojana",
+      "sector": "entrepreneurship",
+      "target_group": ["self_employed", "entrepreneur"],
+      "eligibility_rules": {
+        "employment_status": ["self-employed"],
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "Collateral-free loans up to ₹10 lakh for small business",
+      "application_process": "Apply through banks or microfinance institutions",
+      "official_website": "https://www.mudra.org.in"
+    },
+    {
+      "scheme_id": "atal_pension_yojana",
+      "scheme_name": "Atal Pension Yojana",
+      "sector": "social_security",
+      "target_group": ["unorganized_sector"],
+      "eligibility_rules": {
+        "age_range": [18, 40],
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "Guaranteed pension of ₹1,000-₹5,000 per month after age 60",
+      "application_process": "Enroll through banks or post offices",
+      "official_website": "https://www.atalpensionyojana.gov.in"
+    },
+    {
+      "scheme_id": "kanya_shiksha_pravesh",
+      "scheme_name": "Kanya Shiksha Pravesh Yojana",
+      "sector": "education",
+      "target_group": ["girl_child"],
+      "eligibility_rules": {
+        "gender": ["female"],
+        "education_level": ["primary", "secondary"],
+        "caste": ["any"]
+      },
+      "benefits": "Free education and monthly stipend for girl students",
+      "application_process": "Apply through school administration",
+      "official_website": "https://wcd.nic.in"
+    },
+    {
+      "scheme_id": "national_family_benefit",
+      "scheme_name": "National Family Benefit Scheme",
+      "sector": "social_welfare",
+      "target_group": ["low_income"],
+      "eligibility_rules": {
+        "annual_income": 300000,
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "₹10,000 one-time assistance on death of breadwinner",
+      "application_process": "Apply at local SCCB office with death certificate",
+      "official_website": "https://nsap.nic.in"
+    },
+    {
+      "scheme_id": "old_age_pension",
+      "scheme_name": "Indira Gandhi National Old Age Pension Scheme",
+      "sector": "social_security",
+      "target_group": ["elderly"],
+      "eligibility_rules": {
+        "age_range": [60, 150],
+        "annual_income": 300000,
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "₹500-₹1,000 monthly pension for senior citizens",
+      "application_process": "Apply at local SCCB office",
+      "official_website": "https://nsap.nic.in"
+    },
+    {
+      "scheme_id": "widow_pension",
+      "scheme_name": "Indira Gandhi National Widow Pension Scheme",
+      "sector": "social_security",
+      "target_group": ["women"],
+      "eligibility_rules": {
+        "gender": ["female"],
+        "age_range": [40, 150],
+        "annual_income": 300000,
+        "caste": ["any"]
+      },
+      "benefits": "₹500-₹1,000 monthly pension for widows",
+      "application_process": "Apply at local SCCB office with widow certificate",
+      "official_website": "https://nsap.nic.in"
+    },
+    {
+      "scheme_id": "disability_pension",
+      "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+      "sector": "social_security",
+      "target_group": ["disabled"],
+      "eligibility_rules": {
+        "age_range": [18, 150],
+        "annual_income": 300000,
+        "caste": ["any"],
+        "gender": ["any"]
+      },
+      "benefits": "₹500-₹1,000 monthly pension for persons with disabilities",
+      "application_process": "Apply at local SCCB office with disability certificate",
+      "official_website": "https://nsap.nic.in"
+    }
+  ]
+}
