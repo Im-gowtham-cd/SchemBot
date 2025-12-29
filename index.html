@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welfare Scheme Finder - Government Benefits Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23c300ff%22/></svg>">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="infiniteScroll">
+        <ul class="infiniteScrollContent">
+            <li>WELFARE</li>
+            <li>SCHEMES</li>
+            <li>BENEFITS</li>
+            <li>SUPPORT</li>
+            <li>HELP</li>
+            <li>WELFARE</li>
+            <li>SCHEMES</li>
+            <li>BENEFITS</li>
+            <li>SUPPORT</li>
+            <li>HELP</li>
+        </ul>
+    </div>
+    
+    <div class="infiniteScroll">
+        <ul class="infiniteScrollContent">
+            <li>FARMER</li>
+            <li>STUDENT</li>
+            <li>WOMEN</li>
+            <li>SENIOR</li>
+            <li>RURAL</li>
+            <li>FARMER</li>
+            <li>STUDENT</li>
+            <li>WOMEN</li>
+            <li>SENIOR</li>
+            <li>RURAL</li>
+        </ul>
+    </div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="border"></div>
+            <div class="border"></div>
+            
+            <div class="title-section">
+                <h1 class="main-title">Welfare Scheme Finder</h1>
+                <p class="subtitle">Discover Government Benefits You're Eligible For</p>
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number">18</span>
+                        <span class="stat-label">Schemes</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Sectors</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Impact</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav-section">
+            <div class="nav-buttons">
+                <button class="nav-btn active" onclick="showSection('chat')">Chat</button>
+                <button class="nav-btn" onclick="showSection('examples')">Examples</button>
+                <button class="nav-btn" onclick="showSection('schemes')">Schemes</button>
+                <button class="nav-btn" onclick="showSection('about')">About</button>
+            </div>
+        </nav>
+
+        <!-- Chat Section -->
+        <section id="chat-section" class="content-section active">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Chat with the Bot</h2>
+                    <p>Describe your situation in plain English and get personalized scheme recommendations!</p>
+                </div>
+
+                <!-- Example Prompts -->
+                <div class="examples-quick">
+                    <h3>Try these examples:</h3>
+                    <div class="example-buttons">
+                        <button class="example-btn" onclick="setInput('I am a farmer with 2 hectares of land')">
+                            I am a farmer with 2 hectares of land
+                        </button>
+                        <button class="example-btn" onclick="setInput('I have a girl child studying in 10th standard')">
+                            I have a girl child studying in 10th standard
+                        </button>
+                        <button class="example-btn" onclick="setInput('My family income is low and I am a student')">
+                            My family income is low and I am a student
+                        </button>
+                        <button class="example-btn" onclick="setInput('I am a 65 year old senior citizen with low income')">
+                            I am a 65 year old senior citizen with low income
+                        </button>
+                        <button class="example-btn" onclick="setInput('I am a woman looking for business loan')">
+                            I am a woman looking for business loan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Chat Input -->
+                <div class="chat-input-section">
+                    <div class="input-container">
+                        <textarea 
+                            id="user-input" 
+                            placeholder="Example: I am a farmer with 2 hectares of land. I have a girl child studying in 10th standard."
+                            rows="3"
+                        ></textarea>
+                        <button id="send-btn" onclick="sendMessage()">
+                            Find Schemes
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Loading Animation -->
+                <div id="loading" class="loading hidden">
+                    <div class="loading-spinner"></div>
+                    <p>Analyzing your profile...</p>
+                </div>
+
+                <!-- Chat Messages -->
+                <div id="chat-messages" class="chat-messages">
+                    <div class="welcome-message">
+                        <h3>Welcome to Welfare Scheme Finder!</h3>
+                        <p>I'm here to help you discover government benefits you're eligible for. Just describe your situation above and I'll find matching schemes for you.</p>
+                        
+                        <div class="target-users">
+                            <h4>I can help:</h4>
+                            <div class="user-tags">
+                                <span class="user-tag">Farmers</span>
+                                <span class="user-tag">Students</span>
+                                <span class="user-tag">Women</span>
+                                <span class="user-tag">Rural Citizens</span>
+                                <span class="user-tag">Low-Income Families</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Display -->
+                <div id="profile-display" class="profile-display hidden">
+                    <h3>Your Profile</h3>
+                    <div id="profile-content"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Examples Section -->
+        <section id="examples-section" class="content-section">
+            <div class="examples-container">
+                <h2>Example Scenarios</h2>
+                <div class="scenario-grid">
+                    <div class="scenario-card">
+                        <h3>Farmer Scenario</h3>
+                        <div class="scenario-input">"I am a farmer with 2 hectares of land"</div>
+                        <div class="scenario-output">
+                            <strong>Expected Results:</strong>
+                            <ul>
+                                <li>PM-KISAN - ₹6,000 per year income support</li>
+                                <li>Soil Health Card - Free soil testing</li>
+                                <li>Fasal Bima - Crop insurance</li>
+                            </ul>
+                        </div>
+                        <button class="try-btn" onclick="tryScenario('I am a farmer with 2 hectares of land')">Try This</button>
+                    </div>
+
+                    <div class="scenario-card">
+                        <h3>Student Scenario</h3>
+                        <div class="scenario-input">"I am a student in 12th from SC category with low income"</div>
+                        <div class="scenario-output">
+                            <strong>Expected Results:</strong>
+                            <ul>
+                                <li>National Scholarship - Monthly stipend</li>
+                                <li>Post-Matric Scholarship - Tuition support</li>
+                            </ul>
+                        </div>
+                        <button class="try-btn" onclick="tryScenario('I am a student studying in 12th standard from SC category with low income')">Try This</button>
+                    </div>
+
+                    <div class="scenario-card">
+                        <h3>Girl Child Scenario</h3>
+                        <div class="scenario-input">"I have a girl child studying in 10th standard"</div>
+                        <div class="scenario-output">
+                            <strong>Expected Results:</strong>
+                            <ul>
+                                <li>Beti Bachao Beti Padhao - Education support</li>
+                                <li>Sukanya Samriddhi - Savings scheme</li>
+                                <li>Kanya Shiksha Pravesh - Free education</li>
+                            </ul>
+                        </div>
+                        <button class="try-btn" onclick="tryScenario('I have a girl child studying in 10th standard')">Try This</button>
+                    </div>
+
+                    <div class="scenario-card">
+                        <h3>Senior Citizen Scenario</h3>
+                        <div class="scenario-input">"I am 65 years old with low income"</div>
+                        <div class="scenario-output">
+                            <strong>Expected Results:</strong>
+                            <ul>
+                                <li>Old Age Pension - Monthly pension</li>
+                                <li>Ayushman Bharat - Health insurance</li>
+                            </ul>
+                        </div>
+                        <button class="try-btn" onclick="tryScenario('I am 65 years old with low income')">Try This</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schemes Section -->
+        <section id="schemes-section" class="content-section">
+            <div class="schemes-container">
+                <h2>Available Schemes</h2>
+                <div class="schemes-grid" id="schemes-grid">
+                    <!-- Schemes will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-section" class="content-section">
+            <div class="about-container">
+                <h2>About This Tool</h2>
+                
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Purpose</h3>
+                        <p>This AI-powered chatbot helps Indian citizens identify government welfare schemes they're eligible for using natural language input and rule-based eligibility matching.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <h3>How It Works</h3>
+                        <ol>
+                            <li>You describe your situation in plain English</li>
+                            <li>The system extracts key details (occupation, income, etc.)</li>
+                            <li>It matches your profile against 18 government schemes</li>
+                            <li>You get personalized recommendations with application details</li>
+                        </ol>
+                    </div>
+
+                    <div class="about-card">
+                        <h3>Features</h3>
+                        <ul>
+                            <li>Natural language understanding</li>
+                            <li>18 real government schemes</li>
+                            <li>Instant eligibility checking</li>
+                            <li>Direct links to official portals</li>
+                            <li>No registration required</li>
+                        </ul>
+                    </div>
+
+                    <div class="about-card">
+                        <h3>Useful Links</h3>
+                        <ul>
+                            <li><a href="https://www.myscheme.gov.in" target="_blank">MyScheme Portal</a></li>
+                            <li><a href="https://www.india.gov.in" target="_blank">India.gov.in</a></li>
+                            <li><a href="https://pmkisan.gov.in" target="_blank">PM-KISAN</a></li>
+                            <li><a href="https://scholarships.gov.in" target="_blank">Scholarships Portal</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="disclaimer">
+                    <h3>Disclaimer</h3>
+                    <p>This is a prototype system for demonstration purposes. For official information and applications, please visit the respective government portals. Always verify eligibility criteria on official websites before applying.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Empowering Citizens Through Technology</p>
+        <p>Built with care for social impact</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
