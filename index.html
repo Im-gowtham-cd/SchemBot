@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Welfare Scheme Finder - Government Benefits Chatbot</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23c300ff%22/></svg>">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23c300ff%22/></svg>">
 </head>
+
 <body>
     <!-- Animated Background Elements -->
     <div class="infiniteScroll">
@@ -22,10 +25,34 @@
             <li>SUPPORT</li>
             <li>HELP</li>
         </ul>
+        <ul aria-hidden class="infiniteScrollContent">
+            <li>WELFARE</li>
+            <li>SCHEMES</li>
+            <li>BENEFITS</li>
+            <li>SUPPORT</li>
+            <li>HELP</li>
+            <li>WELFARE</li>
+            <li>SCHEMES</li>
+            <li>BENEFITS</li>
+            <li>SUPPORT</li>
+            <li>HELP</li>
+        </ul>
     </div>
-    
+
     <div class="infiniteScroll">
         <ul class="infiniteScrollContent">
+            <li>FARMER</li>
+            <li>STUDENT</li>
+            <li>WOMEN</li>
+            <li>SENIOR</li>
+            <li>RURAL</li>
+            <li>FARMER</li>
+            <li>STUDENT</li>
+            <li>WOMEN</li>
+            <li>SENIOR</li>
+            <li>RURAL</li>
+        </ul>
+        <ul aria-hidden class="infiniteScrollContent">
             <li>FARMER</li>
             <li>STUDENT</li>
             <li>WOMEN</li>
@@ -45,7 +72,7 @@
         <header class="header">
             <div class="border"></div>
             <div class="border"></div>
-            
+
             <div class="title-section">
                 <h1 class="main-title">Welfare Scheme Finder</h1>
                 <p class="subtitle">Discover Government Benefits You're Eligible For</p>
@@ -97,7 +124,8 @@
                         <button class="example-btn" onclick="setInput('My family income is low and I am a student')">
                             My family income is low and I am a student
                         </button>
-                        <button class="example-btn" onclick="setInput('I am a 65 year old senior citizen with low income')">
+                        <button class="example-btn"
+                            onclick="setInput('I am a 65 year old senior citizen with low income')">
                             I am a 65 year old senior citizen with low income
                         </button>
                         <button class="example-btn" onclick="setInput('I am a woman looking for business loan')">
@@ -109,11 +137,9 @@
                 <!-- Chat Input -->
                 <div class="chat-input-section">
                     <div class="input-container">
-                        <textarea 
-                            id="user-input" 
+                        <textarea id="user-input"
                             placeholder="Example: I am a farmer with 2 hectares of land. I have a girl child studying in 10th standard."
-                            rows="3"
-                        ></textarea>
+                            rows="3"></textarea>
                         <button id="send-btn" onclick="sendMessage()">
                             Find Schemes
                         </button>
@@ -130,8 +156,9 @@
                 <div id="chat-messages" class="chat-messages">
                     <div class="welcome-message">
                         <h3>Welcome to Welfare Scheme Finder!</h3>
-                        <p>I'm here to help you discover government benefits you're eligible for. Just describe your situation above and I'll find matching schemes for you.</p>
-                        
+                        <p>I'm here to help you discover government benefits you're eligible for. Just describe your
+                            situation above and I'll find matching schemes for you.</p>
+
                         <div class="target-users">
                             <h4>I can help:</h4>
                             <div class="user-tags">
@@ -169,7 +196,8 @@
                                 <li>Fasal Bima - Crop insurance</li>
                             </ul>
                         </div>
-                        <button class="try-btn" onclick="tryScenario('I am a farmer with 2 hectares of land')">Try This</button>
+                        <button class="try-btn" onclick="tryScenario('I am a farmer with 2 hectares of land')">Try
+                            This</button>
                     </div>
 
                     <div class="scenario-card">
@@ -182,7 +210,9 @@
                                 <li>Post-Matric Scholarship - Tuition support</li>
                             </ul>
                         </div>
-                        <button class="try-btn" onclick="tryScenario('I am a student studying in 12th standard from SC category with low income')">Try This</button>
+                        <button class="try-btn"
+                            onclick="tryScenario('I am a student studying in 12th standard from SC category with low income')">Try
+                            This</button>
                     </div>
 
                     <div class="scenario-card">
@@ -196,7 +226,8 @@
                                 <li>Kanya Shiksha Pravesh - Free education</li>
                             </ul>
                         </div>
-                        <button class="try-btn" onclick="tryScenario('I have a girl child studying in 10th standard')">Try This</button>
+                        <button class="try-btn"
+                            onclick="tryScenario('I have a girl child studying in 10th standard')">Try This</button>
                     </div>
 
                     <div class="scenario-card">
@@ -209,7 +240,8 @@
                                 <li>Ayushman Bharat - Health insurance</li>
                             </ul>
                         </div>
-                        <button class="try-btn" onclick="tryScenario('I am 65 years old with low income')">Try This</button>
+                        <button class="try-btn" onclick="tryScenario('I am 65 years old with low income')">Try
+                            This</button>
                     </div>
                 </div>
             </div>
@@ -229,11 +261,12 @@
         <section id="about-section" class="content-section">
             <div class="about-container">
                 <h2>About This Tool</h2>
-                
+
                 <div class="about-grid">
                     <div class="about-card">
                         <h3>Purpose</h3>
-                        <p>This AI-powered chatbot helps Indian citizens identify government welfare schemes they're eligible for using natural language input and rule-based eligibility matching.</p>
+                        <p>This AI-powered chatbot helps Indian citizens identify government welfare schemes they're
+                            eligible for using natural language input and rule-based eligibility matching.</p>
                     </div>
 
                     <div class="about-card">
@@ -270,7 +303,9 @@
 
                 <div class="disclaimer">
                     <h3>Disclaimer</h3>
-                    <p>This is a prototype system for demonstration purposes. For official information and applications, please visit the respective government portals. Always verify eligibility criteria on official websites before applying.</p>
+                    <p>This is a prototype system for demonstration purposes. For official information and applications,
+                        please visit the respective government portals. Always verify eligibility criteria on official
+                        websites before applying.</p>
                 </div>
             </div>
         </section>
@@ -285,4 +320,5 @@
     <!-- Scripts -->
     <script src="script.js"></script>
 </body>
+
 </html>

@@ -13,7 +13,7 @@ def check_dependencies():
     try:
         import flask
         import flask_cors
-        print("✅ All dependencies are installed")
+        print("All dependencies are installed")
         return True
     except ImportError as e:
         print(f"Missing dependency: {e}")
